@@ -1,0 +1,58 @@
+/* Chicago — Architectural Steel & Stone — GTK 3 & GTK 4 Palette */
+@define-color background #141924;
+@define-color surface #1c1e24;
+@define-color riveted_beam #2a2f3a;
+@define-color raised_surface #3a3e47;
+@define-color foreground #d8d9d4;
+@define-color daylight_stone #f0f0ec;
+@define-color limestone_grey #9ca1a8;
+@define-color weathered_mortar #7d848f;
+@define-color river_sunset #e2714a;
+@define-color star_terracotta #f08660;
+@define-color brass_glow #e59b48;
+@define-color bright_brass #f2b063;
+@define-color municipal_blue #41829e;
+@define-color bright_blue #5a9cb8;
+@define-color oxidized_copper #5c8c72;
+@define-color bright_copper #73a68a;
+@define-color dusk_plum #966b85;
+@define-color bright_plum #b0839e;
+@define-color lake_teal #4e96a3;
+@define-color bright_teal #66b0bd;
+
+@define-color window_bg_color @background;
+@define-color window_fg_color @foreground;
+@define-color view_bg_color @background;
+@define-color view_fg_color @foreground;
+@define-color sidebar_bg_color @surface;
+@define-color sidebar_fg_color @foreground;
+@define-color headerbar_bg_color @surface;
+@define-color headerbar_fg_color @daylight_stone;
+@define-color headerbar_border_color alpha(@raised_surface, 0.72);
+@define-color card_bg_color @surface;
+@define-color card_fg_color @foreground;
+@define-color popover_bg_color @surface;
+@define-color popover_fg_color @foreground;
+@define-color dialog_bg_color @surface;
+@define-color dialog_fg_color @foreground;
+
+@define-color accent_bg_color @river_sunset;
+@define-color accent_fg_color @background;
+@define-color accent_color @star_terracotta;
+@define-color destructive_bg_color @river_sunset;
+@define-color destructive_fg_color @background;
+@define-color success_bg_color @oxidized_copper;
+@define-color success_fg_color @daylight_stone;
+@define-color warning_bg_color @brass_glow;
+@define-color warning_fg_color @background;
+@define-color error_bg_color @star_terracotta;
+@define-color error_fg_color @background;
+
+@define-color theme_fg_color @foreground;
+@define-color theme_text_color @foreground;
+@define-color theme_bg_color @background;
+@define-color theme_base_color @background;
+@define-color theme_selected_bg_color @riveted_beam;
+@define-color theme_selected_fg_color @daylight_stone;
+@define-color insensitive_fg_color @weathered_mortar;
+@define-color borders alpha(@raised_surface, 0.75);

@@ -1,0 +1,96 @@
+# Chicago — Architectural Steel & Stone — btop Theme
+# Midnight River, Hancock Steel, Carved Limestone, River Sunset, Brass Glow & Municipal Blue
+
+# Main background
+theme[main_bg]="#141924"
+
+# Main text color
+theme[main_fg]="#d8d9d4"
+
+# Title color for boxes
+theme[title]="#f0f0ec"
+
+# Highlight color for keyboard shortcuts
+theme[hi_fg]="#f08660"
+
+# Background color of selected item in processes box
+theme[selected_bg]="#2a2f3a"
+
+# Foreground color of selected item in processes box
+theme[selected_fg]="#f0f0ec"
+
+# Color of inactive/disabled text
+theme[inactive_fg]="#9ca1a8"
+
+# Color of text appearing on top of graphs
+theme[graph_text]="#d8d9d4"
+
+# Background color of the percentage meters
+theme[meter_bg]="#2a2f3a"
+
+# Misc colors for processes box
+theme[proc_misc]="#5a9cb8"
+
+# CPU, Memory, Network, Proc box outline colors
+theme[cpu_box]="#e2714a"
+theme[mem_box]="#41829e"
+theme[net_box]="#4e96a3"
+theme[proc_box]="#e59b48"
+
+# Box divider line and small boxes line color
+theme[div_line]="#3a3e47"
+
+# Temperature graph color (Oxidized Copper -> Brass Glow -> River Sunset)
+theme[temp_start]="#73a68a"
+theme[temp_mid]="#e59b48"
+theme[temp_end]="#f08660"
+
+# CPU graph colors (Municipal Blue -> Brass Glow -> River Sunset)
+theme[cpu_start]="#5a9cb8"
+theme[cpu_mid]="#e59b48"
+theme[cpu_end]="#e2714a"
+
+# Mem/Disk free meter
+theme[free_start]="#5c8c72"
+theme[free_mid]="#73a68a"
+theme[free_end]="#66b0bd"
+
+# Mem/Disk cached meter
+theme[cached_start]="#41829e"
+theme[cached_mid]="#5a9cb8"
+theme[cached_end]="#66b0bd"
+
+# Mem/Disk available meter
+theme[available_start]="#4e96a3"
+theme[available_mid]="#e59b48"
+theme[available_end]="#f2b063"
+
+# Mem/Disk used meter (Brass Glow -> Dusk Plum -> River Sunset)
+theme[used_start]="#e59b48"
+theme[used_mid]="#966b85"
+theme[used_end]="#e2714a"
+
+# Download graph colors (Lake Michigan Teal -> Municipal Blue -> Oxidized Copper)
+theme[download_start]="#4e96a3"
+theme[download_mid]="#5a9cb8"
+theme[download_end]="#73a68a"
+
+# Upload graph colors (Dusk Plum -> Brass Glow -> River Sunset)
+theme[upload_start]="#b0839e"
+theme[upload_mid]="#e59b48"
+theme[upload_end]="#f08660"
+
+# Process box color gradient
+theme[process_start]="#5a9cb8"
+theme[process_mid]="#e59b48"
+theme[process_end]="#e2714a"
+
+# Graph gradient colors (Midnight River -> Daylight Stone spectrum)
+theme[gradient_color_0]="#141924"
+theme[gradient_color_1]="#1c1e24"
+theme[gradient_color_2]="#2a2f3a"
+theme[gradient_color_3]="#3a3e47"
+theme[gradient_color_4]="#41829e"
+theme[gradient_color_5]="#e59b48"
+theme[gradient_color_6]="#e2714a"
+theme[gradient_color_7]="#f0f0ec"

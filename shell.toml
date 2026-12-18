@@ -1,0 +1,126 @@
+# Chicago — Architectural Steel & Stone — Omarchy 4.6 Shell Theme (Bar, Launcher, Menus, Notifications, Lockscreen, OSD)
+# Midnight River & Hancock Steel surfaces, Carved Limestone Light typography,
+# Riveted Beam selections, Dark Iron structural framing, and River Sunset / Brass Glow / Municipal Blue accents.
+
+[bar]
+background       = "#141924"
+background-alpha = 0.94
+text             = "#d8d9d4"
+active           = "#e2714a"
+scale-with-font  = true
+size-horizontal  = 26
+size-vertical    = 28
+
+[hyprland]
+active-border            = "rgba(e2714aee) rgba(e59b48ee) rgba(41829eee) 45deg"
+active-border-foreground = "rgba(e2714aee) rgba(41829eee) 45deg"
+
+[controls]
+normal-color        = "#d8d9d4"
+normal-fill-alpha   = 0.05
+normal-border       = "#3a3e47"
+normal-border-width = 1
+normal-border-alpha = 0.55
+
+hover-cursor-color        = "#f0f0ec"
+hover-cursor-fill-alpha   = 0.12
+hover-cursor-border       = "#e59b48"
+hover-cursor-border-width = 1
+hover-cursor-border-alpha = 0.60
+
+focus-color        = "#e2714a"
+focus-fill-alpha   = 0.14
+focus-border       = "#f08660"
+focus-border-width = 1
+focus-border-alpha = 0.72
+
+selected-color        = "#2a2f3a"
+selected-fill-alpha   = 0.72
+selected-border       = "#e2714a"
+selected-border-width = 1
+selected-border-alpha = 0.85
+
+pressed-fill-alpha   = 0.30
+selection-fill-alpha = 0.52
+
+[popups]
+background       = "#1c1e24"
+background-alpha = 0.96
+text             = "#d8d9d4"
+border           = "hyprland.active-border"
+border-alpha     = 1.0
+
+[tooltip]
+background       = "#1c1e24"
+background-alpha = 0.97
+text             = "#f0f0ec"
+border           = "hyprland.active-border-foreground"
+border-alpha     = 1.0
+
+[notifications]
+background       = "#1c1e24"
+background-alpha = 0.96
+text             = "#d8d9d4"
+border           = "hyprland.active-border"
+border-alpha     = 1.0
+countdown        = "#e2714a"
+
+[launcher]
+background                = "#141924"
+background-alpha          = 0.96
+text                      = "#d8d9d4"
+border                    = "hyprland.active-border"
+border-alpha              = 1.0
+scrim                     = "#0d111a"
+scrim-alpha               = 0.68
+selected-background       = "#2a2f3a"
+selected-background-alpha = 0.80
+selected-text             = "#f0f0ec"
+selected-border           = "#e2714a"
+selected-border-alpha     = 0.85
+
+[menu]
+background                = "#141924"
+background-alpha          = 0.96
+text                      = "#d8d9d4"
+border                    = "hyprland.active-border-foreground"
+border-alpha              = 1.0
+scrim                     = "#0d111a"
+scrim-alpha               = 0.68
+selected-background       = "#2a2f3a"
+selected-background-alpha = 0.80
+selected-text             = "#f0f0ec"
+selected-border           = "#41829e"
+selected-border-alpha     = 0.82
+
+[polkit]
+background       = "#1c1e24"
+background-alpha = 0.98
+text             = "#d8d9d4"
+text-error       = "#f08660"
+border           = "hyprland.active-border"
+border-error     = "#e2714a"
+border-alpha     = 1.0
+scrim            = "#0d111a"
+scrim-alpha      = 0.72
+accent           = "#e2714a"
+
+[lock]
+background       = "#141924"
+background-alpha = 0.88
+text             = "#f0f0ec"
+placeholder      = "#9ca1a8"
+text-error       = "#f08660"
+border           = "rgba(e2714aee) rgba(41829eee) 45deg"
+border-active    = "hyprland.active-border"
+border-error     = "#e2714a"
+border-alpha     = 1.0
+selection        = "#e2714a"
+selection-alpha  = 0.45
+
+[image-picker]
+text                    = "#d8d9d4"
+selected-border         = "#e2714a"
+selected-border-alpha   = 1.0
+unselected-border       = "#3a3e47"
+unselected-border-alpha = 0.50

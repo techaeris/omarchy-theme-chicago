@@ -1,0 +1,74 @@
+# Chicago — Architectural Steel & Stone ("Architectural Steel & Stone") — Omarchy 4.6+ Theme Palette
+# Built natively on Omarchy 4.6's colors.toml template engine • built by TECHAERIS
+# Surfaces: Midnight River (#141924), Hancock Steel (#1c1e24), Riveted Beam (#2a2f3a), Dark Iron (#3a3e47)
+# Typography: Carved Limestone Light (#d8d9d4), Daylight Stone (#f0f0ec), Limestone Grey (#9ca1a8)
+# Accents: River Sunset / Chicago Star Terracotta (#e2714a / #f08660), Brass Glow (#e59b48 / #f2b063),
+#          Municipal Blue (#41829e / #5a9cb8), Oxidized Copper (#5c8c72 / #73a68a),
+#          Dusk Plum (#966b85 / #b0839e), Lake Michigan Teal (#4e96a3 / #66b0bd)
+
+mode = "dark"
+
+# Core Accents & Surfaces
+accent = "#e2714a"
+accent_secondary = "#e59b48"
+cursor = "#e2714a"
+selection = "#2a2f3a"
+selection_background = "#2a2f3a"
+selection_foreground = "#f0f0ec"
+muted = "#9ca1a8"
+
+# Boot Splash & Login Accents
+splash_accent = "#e2714a"
+splash_foreground = "#f0f0ec"
+
+# Backgrounds (Midnight River, Hancock Steel, Riveted Beam & Dark Iron)
+background = "#141924"
+dark_surface = "#1c1e24"
+dark_background = "#1c1e24"
+darker_background = "#0d111a"
+lighter_background = "#2a2f3a"
+
+# Foregrounds (Carved Limestone Light, Daylight Stone & Limestone Grey)
+foreground = "#d8d9d4"
+dark_foreground = "#7d848f"
+light_foreground = "#e4e5e0"
+bright_foreground = "#f0f0ec"
+
+# Hyprland & Shell Active/Inactive Border Gradients (River Sunset -> Brass Glow -> Municipal Blue)
+hyprland_active_border = "rgba(e2714aee) rgba(e59b48ee) rgba(41829eee) 45deg"
+hyprland_inactive_border = "rgba(3a3e47cc)"
+
+# Semantic Colors (Omarchy 4.6 Native Templates — WCAG contrast verified on #141924)
+red = "#e2714a"
+green = "#5c8c72"
+yellow = "#e59b48"
+orange = "#e2714a"
+blue = "#41829e"
+magenta = "#966b85"
+cyan = "#4e96a3"
+brown = "#9e6d52"
+
+bright_red = "#f08660"
+bright_green = "#73a68a"
+bright_yellow = "#f2b063"
+bright_blue = "#5a9cb8"
+bright_magenta = "#b0839e"
+bright_cyan = "#66b0bd"
+
+# Standard 16-Color ANSI Palette (Architectural Steel & Stone Specification)
+color0 = "#141924"
+color1 = "#e2714a"
+color2 = "#5c8c72"
+color3 = "#e59b48"
+color4 = "#41829e"
+color5 = "#966b85"
+color6 = "#4e96a3"
+color7 = "#d8d9d4"
+color8 = "#3a3e47"
+color9 = "#f08660"
+color10 = "#73a68a"
+color11 = "#f2b063"
+color12 = "#5a9cb8"
+color13 = "#b0839e"
+color14 = "#66b0bd"
+color15 = "#f0f0ec"

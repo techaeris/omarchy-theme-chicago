@@ -1,0 +1,12 @@
+/* Chicago — Architectural Steel & Stone — Waybar Palette */
+@define-color background #141924;
+@define-color surface #1c1e24;
+@define-color foreground #d8d9d4;
+@define-color bright_foreground #f0f0ec;
+@define-color accent #e2714a;
+@define-color accent_secondary #e59b48;
+@define-color municipal_blue #41829e;
+@define-color selection #2a2f3a;
+@define-color muted #9ca1a8;
+@define-color critical #f08660;
+@define-color border #3a3e47;
