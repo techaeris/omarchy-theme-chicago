@@ -174,6 +174,16 @@ cp fastfetch/chicago.txt fastfetch/config.jsonc ~/.config/fastfetch/
 
 #### 3. Lockscreen Explorer QML Designs (`ChicagoSteel.qml` & `ChicagoSkyline.qml`)
 
+| Centered Steel &amp; Limestone (`ChicagoSteel.qml`) | Asymmetric Architectural Elevation (`ChicagoSkyline.qml`) |
+| :---: | :---: |
+| ![ChicagoSteel Lockscreen](assets/lockscreen-chicago-steel.webp) | ![ChicagoSkyline Lockscreen](assets/lockscreen-chicago-skyline.webp) |
+
+<div align="center">
+  <em>Two optional Lockscreen Explorer presets: Centered Hancock X-Braced &amp; 4-Star Steel Clock over Plate 24 (Chicago River Dusk) &amp; Asymmetric Bottom-Left Architectural Elevation HUD over Plate 20 (Michigan Avenue Bridge)</em>
+</div>
+
+<br />
+
 ```bash
 mkdir -p ~/.config/omarchy/lock-designs
 cp lock-designs/ChicagoSteel.qml lock-designs/ChicagoSkyline.qml ~/.config/omarchy/lock-designs/
