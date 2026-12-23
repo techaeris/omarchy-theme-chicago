@@ -1,0 +1,87 @@
+# Chicago — Architectural Steel & Stone — btop Telemetry Theme
+# Base (#141924 / #1C1E24), Frame (#2A2F3A), Foreground (#D8D9D4),
+# Muted (#9CA1A8) -> Foreground (#D8D9D4) -> Accent (#E2714A / #F08660) gradients.
+
+# Main background
+theme[main_bg]="#141924"
+
+# Main text color
+theme[main_fg]="#D8D9D4"
+
+# Title color for boxes
+theme[title]="#D8D9D4"
+
+# Highlight color for keyboard shortcuts
+theme[hi_fg]="#E2714A"
+
+# Background color of selected item in processes box
+theme[selected_bg]="#2A2F3A"
+
+# Foreground color of selected item in processes box
+theme[selected_fg]="#F0F0EC"
+
+# Color of inactive/disabled text
+theme[inactive_fg]="#9CA1A8"
+
+# Color of text appearing on top of graphs
+theme[graph_text]="#D8D9D4"
+
+# Background color of the percentage meters
+theme[meter_bg]="#1C1E24"
+
+# Misc colors for processes box including mini cpu graphs and details text
+theme[proc_misc]="#F08660"
+
+# CPU, Memory/Disk, Network, Proc box outline colors
+theme[cpu_box]="#2A2F3A"
+theme[mem_box]="#2A2F3A"
+theme[net_box]="#2A2F3A"
+theme[proc_box]="#2A2F3A"
+
+# Box divider line and small boxes line color
+theme[div_line]="#2A2F3A"
+
+# Temperature / GPU thermal graph colors
+theme[temp_start]="#9CA1A8"
+theme[temp_mid]="#D8D9D4"
+theme[temp_end]="#F08660"
+
+# CPU / GPU utilization graph colors
+theme[cpu_start]="#9CA1A8"
+theme[cpu_mid]="#D8D9D4"
+theme[cpu_end]="#E2714A"
+
+# Mem/Disk free meter
+theme[free_start]="#2A2F3A"
+theme[free_mid]="#9CA1A8"
+theme[free_end]="#D8D9D4"
+
+# Mem/Disk cached meter
+theme[cached_start]="#9CA1A8"
+theme[cached_mid]="#D8D9D4"
+theme[cached_end]="#E2714A"
+
+# Mem/Disk available meter
+theme[available_start]="#9CA1A8"
+theme[available_mid]="#D8D9D4"
+theme[available_end]="#E2714A"
+
+# Mem/Disk used meter
+theme[used_start]="#9CA1A8"
+theme[used_mid]="#D8D9D4"
+theme[used_end]="#F08660"
+
+# Download graph colors
+theme[download_start]="#9CA1A8"
+theme[download_mid]="#D8D9D4"
+theme[download_end]="#E2714A"
+
+# Upload graph colors
+theme[upload_start]="#9CA1A8"
+theme[upload_mid]="#D8D9D4"
+theme[upload_end]="#F08660"
+
+# Process box color gradient
+theme[process_start]="#9CA1A8"
+theme[process_mid]="#D8D9D4"
+theme[process_end]="#E2714A"
